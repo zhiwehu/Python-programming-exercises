@@ -1137,9 +1137,17 @@ Hints:
 Use filter() to filter elements of a list.
 Use lambda to define anonymous functions.
 
+Explanation:
+- `range(1, 21)` generates integers `1` through `20` (start is inclusive, stop `21` is exclusive).
+- `filter(lambda x: x % 2 == 0, range(1, 21))` evaluates `x % 2 == 0` lazily for each item: `1 -> False`, `2 -> True`, `3 -> False`, `4 -> True`, ..., `20 -> True`.
+- In Python 3, `filter()` returns a lazy `filter` iterator object (`<filter object at 0x...>`) rather than a `list`; wrapping it in `list(evenNumbers)` materializes `[2, 4, 6, 8, 10, 12, 14, 16, 18, 20]`.
+- Smallest supported range inputs: `list(filter(lambda x: x % 2 == 0, range(1, 2)))` produces `[]`, and `list(filter(lambda x: x % 2 == 0, range(1, 3)))` produces `[2]`.
+
 Solution
 ```python
-evenNumbers = filter(lambda x: x%2==0, range(1,21))
+# range(1, 21) yields 1..20; filter() returns a lazy iterator over items where x % 2 == 0
+evenNumbers = filter(lambda x: x % 2 == 0, range(1, 21))
+# Prints "<filter object at 0x...>" in Python 3; list(evenNumbers) yields [2, 4, ..., 20]
 print(evenNumbers)
 ```
 
