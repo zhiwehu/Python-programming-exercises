@@ -1,0 +1,32 @@
+{
+  "task_id": "R28-T058",
+  "question": 13,
+  "python_version": "3.14.7 (v3.14.7:823f0323ee6, Aug  5 2026, 07:07:01) [Clang 21.0.0 (clang-2100.1.1.101)]",
+  "cases": [
+    {
+      "name": "published_example",
+      "input": "hello world! 123\n",
+      "expected_stdout": "LETTERS 10\nDIGITS 3\n",
+      "actual_stdout": "LETTERS 10\nDIGITS 3\n"
+    },
+    {
+      "name": "smallest_supported_input",
+      "input": "a1\n",
+      "expected_stdout": "LETTERS 1\nDIGITS 1\n",
+      "actual_stdout": "LETTERS 1\nDIGITS 1\n"
+    },
+    {
+      "name": "empty_result_contrast",
+      "input": "\n",
+      "expected_stdout": "LETTERS 0\nDIGITS 0\n",
+      "actual_stdout": "LETTERS 0\nDIGITS 0\n"
+    },
+    {
+      "name": "punctuation_only_contrast",
+      "input": "!\n",
+      "expected_stdout": "LETTERS 0\nDIGITS 0\n",
+      "actual_stdout": "LETTERS 0\nDIGITS 0\n"
+    }
+  ],
+  "status": "PASS"
+}

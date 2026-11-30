@@ -336,6 +336,12 @@ DIGITS 3
 Hints:
 In case of input data being supplied to the question, it should be assumed to be a console input.
 
+Failure cases & source contract:
+- Non-alphanumeric characters (such as spaces `' '` and punctuation `'!'` in `hello world! 123`) fall into `else: pass` and are silently ignored; only `c.isdigit()` and `c.isalpha()` increment counters.
+- Total operation / empty-result contrast: an empty input `""` or punctuation-only input `"!"` does not raise an error and instead outputs `LETTERS 0` and `DIGITS 0`.
+- Common misconception: `str.isdigit()` and `str.isalpha()` follow Unicode character properties rather than ASCII-only rules (for example, `'²'.isdigit()` is `True` and `'é'.isalpha()` is `True`).
+- Smallest supported non-empty mixed input: `"a1"` outputs `LETTERS 1` and `DIGITS 1`.
+
 Solution:
 ```python
 s = input()
