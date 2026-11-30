@@ -2143,6 +2143,11 @@ We count 35 heads and 94 legs among the chickens and rabbits in a farm. How many
 Hint:
 Use for loop to iterate all possible solutions.
 
+Resource & scaling note:
+- Time complexity: `solve(numheads, numlegs)` performs a linear scan `for i in range(numheads + 1)`, taking at most `numheads + 1` iterations (`O(numheads)` worst-case when no solution exists or at `i = numheads`). For `solve(35, 94)`, it checks `i = 0..23` (24 iterations) and returns `(23, 12)`.
+- Space complexity: `O(1)` auxiliary memory because `range(numheads + 1)` is a lazy sequence and only scalar integers `i` and `j` are held per step (no intermediate list is allocated).
+- Return type & smallest supported input: returns a 2-tuple `(int, int)` when solvable (`solve(0, 0) == (0, 0)` in 1 iteration; `solve(1, 2) == (1, 0)`), or `('No solutions!', 'No solutions!')` when unsolvable (`solve(1, 3)`).
+
 Solution:
 ```python
 def solve(numheads,numlegs):
