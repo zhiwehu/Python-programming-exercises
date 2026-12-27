@@ -44,6 +44,13 @@ for i in range(2000, 3201):
 print(','.join(l))
 ```
 
+A list-comprehension approach:
+
+```python
+numbers = [str(i) for i in range(2000, 3201) if i % 7 == 0 and i % 5 != 0]
+print(','.join(numbers))
+```
+
 </details>
 
 ### Question 2
@@ -112,6 +119,13 @@ for i in range(1,n+1):
     d[i]=i*i
 
 print(d)
+```
+
+A dictionary-comprehension approach:
+
+```python
+n = int(input())
+print({i: i * i for i in range(1, n + 1)})
 ```
 
 </details>
@@ -615,12 +629,10 @@ Then, the output of the program should be:
 
 Hints:
 In case of input data being supplied to the question, it should be assumed to be a console input.
-We use itemgetter to enable multiple sort keys.
+Use a tuple as the sort key, converting age and height to integers for numeric ordering.
 
 <details>
 <summary><b>Solution - Click to expand</b></summary>
-
-from operator import itemgetter, attrgetter
 
 ```python
 l = []
@@ -630,7 +642,7 @@ while True:
         break
     l.append(tuple(s.split(",")))
 
-print(sorted(l, key=itemgetter(0,1,2)))
+print(sorted(l, key=lambda row: (row[0], int(row[1]), int(row[2]))))
 ```
 
 </details>
@@ -748,8 +760,7 @@ line = input()
 for word in line.split():
     freq[word] = freq.get(word,0)+1
 
-words = freq.keys()
-words.sort()
+words = sorted(freq)
 
 for w in words:
     print("%s:%d" % (w,freq[w]))
@@ -1181,7 +1192,7 @@ def printList():
 	li=list()
 	for i in range(1,21):
 		li.append(i**2)
-	print li[5:]
+	print(li[5:])
 
 printList()
 ```
@@ -1248,8 +1259,8 @@ Use tuple() to generate a tuple from a list.
 tp=(1,2,3,4,5,6,7,8,9,10)
 li=list()
 for i in tp:
-	if tp[i]%2==0:
-		li.append(tp[i])
+	if i%2==0:
+		li.append(i)
 
 tp2=tuple(li)
 print(tp2)
@@ -1268,11 +1279,11 @@ Use if statement to judge condition.
 <summary><b>Solution - Click to expand</b></summary>
 
 ```python
-s= raw_input()
-if s=="yes" or s=="YES" or s=="Yes":
-    print "Yes"
+s = input()
+if s in ("yes", "YES", "Yes"):
+    print("Yes")
 else:
-    print "No"
+    print("No")
 ```
 
 </details>
@@ -1434,7 +1445,7 @@ class Circle(object):
         return self.radius**2*3.14
 
 aCircle = Circle(2)
-print aCircle.area()
+print(aCircle.area())
 ```
 
 </details>
@@ -1530,7 +1541,7 @@ try:
     throws()
 except ZeroDivisionError:
     print("division by zero!")
-except Exception, err:
+except Exception as err:
     print('Caught an exception')
 finally:
     print('In finally block for cleanup')
