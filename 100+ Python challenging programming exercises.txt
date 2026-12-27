@@ -266,9 +266,8 @@ In case of input data being supplied to the question, it should be assumed to be
 We use a set container to remove duplicated data automatically and then use sorted() to sort the data.
 
 Solution:
-s = raw_input()
-words = [word for word in s.split(" ")]
-print " ".join(sorted(list(set(words))))
+words = raw_input().split()
+print " ".join(sorted(set(words)))
 #----------------------------------------#
 
 #----------------------------------------#
@@ -403,7 +402,7 @@ Question 16
 Level 2
 
 Question:
-Use a list comprehension to square each odd number in a list. The list is input by a sequence of comma-separated numbers.
+Use a list comprehension to square each odd number in a list, omitting the even numbers. The list is input as a sequence of comma-separated integers.
 Suppose the following input is supplied to the program:
 1,2,3,4,5,6,7,8,9
 Then the output should be:
@@ -545,7 +544,7 @@ Question 20
 Level 3
 
 Question:
-Define a class with a generator that can iterate the numbers, which are divisible by 7, between a given range 0 and n.
+Define a generator function that yields the numbers divisible by 7 from 0 up to, but not including, n.
 
 Hints:
 Consider use yield
@@ -1569,7 +1568,7 @@ Write a program to compute:
 f(n)=f(n-1)+100 when n>0
 and f(0)=1
 
-with a given n input by console (n>0).
+with a given n input by console (n>=0).
 
 Example:
 If the following n is given as input to the program:
@@ -1578,7 +1577,7 @@ If the following n is given as input to the program:
 
 Then, the output of the program should be:
 
-500
+501
 
 In case of input data being supplied to the question, it should be assumed to be a console input.
 
@@ -1589,7 +1588,7 @@ Solution:
 
 def f(n):
     if n==0:
-        return 0
+        return 1
     else:
         return f(n-1)+100
 
