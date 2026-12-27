@@ -5,10 +5,10 @@
 Beginner means someone who has just gone through at least an introductory Python course. They can solve some problems with 1 or 2 Python classes or functions. Normally, the answers could directly be found in the textbooks.
 
 ### Level 2	Intermediate 
-Intermediate means someone who has just learned Python, but already has a relatively strong programming background from before. Users should be able to solve problems which may involve 3 or 3 Python classes or functions. The answers cannot be directly be found in the textbooks.
+Intermediate means someone who has just learned Python, but already has a relatively strong programming background from before. Users should be able to solve problems which may involve 3 or 4 Python classes or functions. The answers cannot be found directly in the textbooks.
 
 ### Level 3	Advanced. 
-Advanced means someone should use Python to solve more complex problems using more rich libraries functions and data structures and algorithms. They should solve a problem using several Python standard packages and advanced techniques.
+Advanced means someone should use Python to solve more complex problems using richer library functions and data structures and algorithms. They should solve a problem using several Python standard packages and advanced techniques.
 
 ----
 
@@ -32,7 +32,9 @@ The numbers obtained should be printed in a comma-separated sequence on a single
 Hints: 
 Consider use range(#begin, #end) method
 
-Solution:
+<details>
+<summary><b>Solution - Click to expand</b></summary>
+
 ```python
 l=[]
 for i in range(2000, 3201):
@@ -42,21 +44,25 @@ for i in range(2000, 3201):
 print(','.join(l))
 ```
 
+</details>
+
 ### Question 2
 Level 1
 
 Question:
-Write a program which can compute the factorial of a given numbers.
+Write a program which can compute the factorial of a given number.
 The results should be printed in a comma-separated sequence on a single line.
 Suppose the following input is supplied to the program:
 8
-Then, the output should be:
+Then the output should be:
 40320
 
 Hints:
 In case of input data being supplied to the question, it should be assumed to be a console input.
 
-Solution:
+<details>
+<summary><b>Solution - Click to expand</b></summary>
+
 ```python
 def fact(x):
     if x == 0:
@@ -67,6 +73,21 @@ x=int(input())
 print(fact(x))
 ```
 
+An iterative approach:
+
+```python
+def factorial(n):
+    result = 1
+    for i in range(2, n + 1):
+        result *= i
+    return result
+
+x = int(input())
+print(factorial(x))
+```
+
+</details>
+
 ### Question 3
 Level 1
 
@@ -74,14 +95,16 @@ Question:
 With a given integral number n, write a program to generate a dictionary that contains (i, i*i) such that is an integral number between 1 and n (both included). and then the program should print the dictionary.
 Suppose the following input is supplied to the program:
 8
-Then, the output should be:
+Then the output should be:
 {1: 1, 2: 4, 3: 9, 4: 16, 5: 25, 6: 36, 7: 49, 8: 64}
 
 Hints:
 In case of input data being supplied to the question, it should be assumed to be a console input.
 Consider use dict()
 
-Solution:
+<details>
+<summary><b>Solution - Click to expand</b></summary>
+
 ```python
 n=int(input())
 d=dict()
@@ -91,22 +114,26 @@ for i in range(1,n+1):
 print(d)
 ```
 
+</details>
+
 ### Question 4
 Level 1
 
 Question:
-Write a program which accepts a sequence of comma-separated numbers from console and generate a list and a tuple which contains every number.
+Write a program which accepts a sequence of comma-separated numbers from console and generates a list and a tuple which contains every number.
 Suppose the following input is supplied to the program:
 34,67,55,33,12,98
-Then, the output should be:
+Then the output should be:
 ['34', '67', '55', '33', '12', '98']
 ('34', '67', '55', '33', '12', '98')
 
 Hints:
 In case of input data being supplied to the question, it should be assumed to be a console input.
-tuple() method can convert list to tuple
+tuple() method can convert a list to a tuple
 
-Solution:
+<details>
+<summary><b>Solution - Click to expand</b></summary>
+
 ```python
 values=input()
 l=values.split(",")
@@ -115,6 +142,8 @@ print(l)
 print(t)
 ```
 
+</details>
+
 ### Question 5
 Level 1
 
@@ -122,12 +151,14 @@ Question:
 Define a class which has at least two methods:
 getString: to get a string from console input
 printString: to print the string in upper case.
-Also please include simple test function to test the class methods.
+Also please include a simple test function to test the class methods.
 
 Hints:
 Use __init__ method to construct some parameters
 
-Solution:
+<details>
+<summary><b>Solution - Click to expand</b></summary>
+
 ```python
 class InputOutString(object):
     def __init__(self):
@@ -144,6 +175,8 @@ strObj.getString()
 strObj.printString()
 ```
 
+</details>
+
 ### Question 6
 Level 2
 
@@ -154,7 +187,7 @@ Following are the fixed values of C and H:
 C is 50. H is 30.
 D is the variable whose values should be input to your program in a comma-separated sequence.
 Example
-Let us assume the following comma separated input sequence is given to the program:
+Let us assume the following comma-separated input sequence is given to the program:
 100,150,180
 The output of the program should be:
 18,22,24
@@ -163,7 +196,9 @@ Hints:
 If the output received is in decimal form, it should be rounded off to its nearest value (for example, if the output received is 26.0, it should be printed as 26)
 In case of input data being supplied to the question, it should be assumed to be a console input. 
 
-Solution:
+<details>
+<summary><b>Solution - Click to expand</b></summary>
+
 ```python
 import math
 c=50
@@ -176,11 +211,13 @@ for d in items:
 print(','.join(value))
 ```
 
+</details>
+
 ### Question 7
 Level 2
 
 Question:
-Write a program which takes 2 digits, X,Y as input and generates a 2-dimensional array. The element value in the i-th row and j-th column of the array should be i*j.
+Write a program that takes 2 digits, X, Y as input and generates a 2-dimensional array. The element value in the i-th row and j-th column of the array should be i*j.
 Note: i=0,1.., X-1; j=0,1,¡­Y-1.
 Example
 Suppose the following inputs are given to the program:
@@ -191,7 +228,9 @@ Then, the output of the program should be:
 Hints:
 Note: In case of input data being supplied to the question, it should be assumed to be a console input in a comma-separated form.
 
-Solution:
+<details>
+<summary><b>Solution - Click to expand</b></summary>
+
 ```python
 input_str = input()
 dimensions=[int(x) for x in input_str.split(',')]
@@ -206,42 +245,50 @@ for row in range(rowNum):
 print(multilist)
 ```
 
+</details>
+
 ### Question 8
 Level 2
 
 Question:
-Write a program that accepts a comma separated sequence of words as input and prints the words in a comma-separated sequence after sorting them alphabetically.
+Write a program that accepts a comma-separated sequence of words as input and prints the words in a comma-separated sequence after sorting them alphabetically.
 Suppose the following input is supplied to the program:
 without,hello,bag,world
-Then, the output should be:
+Then the output should be:
 bag,hello,without,world
 
 Hints:
 In case of input data being supplied to the question, it should be assumed to be a console input.
 
-Solution:
+<details>
+<summary><b>Solution - Click to expand</b></summary>
+
 ```python
 items=[x for x in input().split(',')]
 items.sort()
 print(','.join(items))
 ```
 
+</details>
+
 ### Question 9
 Level 2
 
 Question£º
-Write a program that accepts sequence of lines as input and prints the lines after making all characters in the sentence capitalized.
+Write a program that accepts sequences of lines as input and prints the lines after making all characters in the sentence capitalized.
 Suppose the following input is supplied to the program:
 Hello world
 Practice makes perfect
-Then, the output should be:
+Then the output should be:
 HELLO WORLD
 PRACTICE MAKES PERFECT
 
 Hints:
 In case of input data being supplied to the question, it should be assumed to be a console input.
 
-Solution:
+<details>
+<summary><b>Solution - Click to expand</b></summary>
+
 ```python
 lines = []
 while True:
@@ -255,32 +302,38 @@ for sentence in lines:
     print(sentence)
 ```
 
+</details>
+
 ### Question 10
 Level 2
 
 Question:
-Write a program that accepts a sequence of whitespace separated words as input and prints the words after removing all duplicate words and sorting them alphanumerically.
+Write a program that accepts a sequence of whitespace-separated words as input and prints the words after removing all duplicate words and sorting them alphanumerically.
 Suppose the following input is supplied to the program:
 hello world and practice makes perfect and hello world again
-Then, the output should be:
+Then the output should be:
 again and hello makes perfect practice world
 
 Hints:
 In case of input data being supplied to the question, it should be assumed to be a console input.
-We use set container to remove duplicated data automatically and then use sorted() to sort the data.
+We use a set container to remove duplicated data automatically and then use sorted() to sort the data.
 
-Solution:
+<details>
+<summary><b>Solution - Click to expand</b></summary>
+
 ```python
 s = input()
 words = [word for word in s.split(" ")]
 print(" ".join(sorted(list(set(words)))))
 ```
 
+</details>
+
 ### Question 11
 Level 2
 
 Question:
-Write a program which accepts a sequence of comma separated 4 digit binary numbers as its input and then check whether they are divisible by 5 or not. The numbers that are divisible by 5 are to be printed in a comma separated sequence.
+Write a program which accepts a sequence of comma-separated 4 digit binary numbers as its input and then check whether they are divisible by 5 or not. The numbers that are divisible by 5 are to be printed in a comma-separated sequence.
 Example:
 0100,0011,1010,1001
 Then the output should be:
@@ -290,7 +343,9 @@ Notes: Assume the data is input by console.
 Hints:
 In case of input data being supplied to the question, it should be assumed to be a console input.
 
-Solution:
+<details>
+<summary><b>Solution - Click to expand</b></summary>
+
 ```python
 value = []
 items=[x for x in input().split(',')]
@@ -302,17 +357,21 @@ for p in items:
 print(','.join(value))
 ```
 
+</details>
+
 ### Question 12
 Level 2
 
 Question:
-Write a program, which will find all such numbers between 1000 and 3000 (both included) such that each digit of the number is an even number.
+Write a program which will find all such numbers between 1000 and 3000 (both included) such that each digit of the number is an even number.
 The numbers obtained should be printed in a comma-separated sequence on a single line.
 
 Hints:
 In case of input data being supplied to the question, it should be assumed to be a console input.
 
-Solution:
+<details>
+<summary><b>Solution - Click to expand</b></summary>
+
 ```python
 values = []
 for i in range(1000, 3001):
@@ -322,21 +381,25 @@ for i in range(1000, 3001):
 print(",".join(values))
 ```
 
+</details>
+
 ### Question 13
 Level 2
 
 Question:
-Write a program that accepts a sentence and calculate the number of letters and digits.
+Write a program that accepts a sentence and calculates the number of letters and digits.
 Suppose the following input is supplied to the program:
 hello world! 123
-Then, the output should be:
+Then the output should be:
 LETTERS 10
 DIGITS 3
 
 Hints:
 In case of input data being supplied to the question, it should be assumed to be a console input.
 
-Solution:
+<details>
+<summary><b>Solution - Click to expand</b></summary>
+
 ```python
 s = input()
 d={"DIGITS":0, "LETTERS":0}
@@ -351,21 +414,25 @@ print("LETTERS", d["LETTERS"])
 print("DIGITS", d["DIGITS"])
 ```
 
+</details>
+
 ### Question 14
 Level 2
 
 Question:
-Write a program that accepts a sentence and calculate the number of upper case letters and lower case letters.
+Write a program that accepts a sentence and calculates the number of upper case letters and lowercase letters.
 Suppose the following input is supplied to the program:
 Hello world!
-Then, the output should be:
+Then the output should be:
 UPPER CASE 1
 LOWER CASE 9
 
 Hints:
 In case of input data being supplied to the question, it should be assumed to be a console input.
 
-Solution:
+<details>
+<summary><b>Solution - Click to expand</b></summary>
+
 ```python
 s = input()
 d={"UPPER CASE":0, "LOWER CASE":0}
@@ -380,6 +447,8 @@ print("UPPER CASE", d["UPPER CASE"])
 print("LOWER CASE", d["LOWER CASE"])
 ```
 
+</details>
+
 ### Question 15
 Level 2
 
@@ -387,13 +456,14 @@ Question:
 Write a program that computes the value of a+aa+aaa+aaaa with a given digit as the value of a.
 Suppose the following input is supplied to the program:
 9
-Then, the output should be:
+Then the output should be:
 11106
 
 Hints:
 In case of input data being supplied to the question, it should be assumed to be a console input.
 
-Solution:
+<details>
+<summary><b>Solution - Click to expand</b></summary>
 
 ```python
 a = input()
@@ -404,6 +474,8 @@ n4 = int( "%s%s%s%s" % (a,a,a,a) )
 print(n1+n2+n3+n4)
 ```
 
+</details>
+
 ### Question 16
 Level 2
 
@@ -411,13 +483,14 @@ Question:
 Use a list comprehension to square each odd number in a list. The list is input by a sequence of comma-separated numbers.
 Suppose the following input is supplied to the program:
 1,2,3,4,5,6,7,8,9
-Then, the output should be:
+Then the output should be:
 1,9,25,49,81
 
 Hints:
 In case of input data being supplied to the question, it should be assumed to be a console input.
 
-Solution:
+<details>
+<summary><b>Solution - Click to expand</b></summary>
 
 ```python
 values = input().split(',')
@@ -425,11 +498,13 @@ numbers = [str(int(x) ** 2) for x in values if int(x) % 2 != 0]
 print(','.join(numbers))
 ```
 
+</details>
+
 ### Question 17
 Level 2
 
 Question:
-Write a program that computes the net amount of a bank account based a transaction log from console input. The transaction log format is shown as following:
+Write a program that computes the net amount of a bank account based on a transaction log from console input. The transaction log format is shown as following:
 D 100
 W 200
 
@@ -439,13 +514,14 @@ D 300
 D 300
 W 200
 D 100
-Then, the output should be:
+Then the output should be:
 500
 
 Hints:
 In case of input data being supplied to the question, it should be assumed to be a console input.
 
-Solution:
+<details>
+<summary><b>Solution - Click to expand</b></summary>
 
 ```python
 netAmount = 0
@@ -465,6 +541,8 @@ while True:
 print(netAmount)
 ```
 
+</details>
+
 ### Question 18
 Level 3
 
@@ -477,7 +555,7 @@ Following are the criteria for checking the password:
 3. At least 1 character from [$#@]
 4. Minimum length of transaction password: 6
 5. Maximum length of transaction password: 12
-Your program should accept a sequence of comma separated passwords and will check them according to the above criteria. Passwords that match the criteria are to be printed, each separated by a comma.
+Your program should accept a sequence of comma-separated passwords and will check them according to the above criteria. Passwords that match the criteria are to be printed, each separated by a comma.
 Example
 If the following passwords are given as input to the program:
 ABd1234@1,a F1#,2w3E*,2We3345
@@ -487,7 +565,8 @@ ABd1234@1
 Hints:
 In case of input data being supplied to the question, it should be assumed to be a console input.
 
-Solutions:
+<details>
+<summary><b>Solution - Click to expand</b></summary>
 
 ```python
 import re
@@ -514,15 +593,17 @@ for p in items:
 print(",".join(value))
 ```
 
+</details>
+
 ### Question 19
 Level 3
 
 Question:
-You are required to write a program to sort the (name, age, height) tuples by ascending order where name is string, age and height are numbers. The tuples are input by console. The sort criteria is:
+You are required to write a program to sort the (name, age, height) tuples by ascending order where name is a string, age and height are numbers. The tuples are input by console. The sort criteria is:
 1: Sort based on name;
 2: Then sort based on age;
-3: Then sort by score.
-The priority is that name > age > score.
+3: Then sort by height.
+The priority is that name > age > height.
 If the following tuples are given as input to the program:
 Tom,19,80
 John,20,90
@@ -536,7 +617,9 @@ Hints:
 In case of input data being supplied to the question, it should be assumed to be a console input.
 We use itemgetter to enable multiple sort keys.
 
-Solutions:
+<details>
+<summary><b>Solution - Click to expand</b></summary>
+
 from operator import itemgetter, attrgetter
 
 ```python
@@ -550,41 +633,50 @@ while True:
 print(sorted(l, key=itemgetter(0,1,2)))
 ```
 
+</details>
+
 ### Question 20
 Level 3
 
 Question:
-Define a class with a generator which can iterate the numbers, which are divisible by 7, between a given range 0 and n.
+Define a class with a generator that yields the numbers divisible by 7 from 0 up to, but not including, n.
 
 Hints:
 Consider use yield
 
-Solution:
+<details>
+<summary><b>Solution - Click to expand</b></summary>
 
 ```python
-def putNumbers(n):
-    for i in range(n):
-        if i % 7 == 0:
-            yield i
+class MultiplesOfSeven:
+    def __init__(self, n):
+        self.n = n
+
+    def __iter__(self):
+        for i in range(self.n):
+            if i % 7 == 0:
+                yield i
 
 
-for i in putNumbers(100):
+for i in MultiplesOfSeven(100):
     print(i)
 ```
+
+</details>
 
 ### Question 21
 Level 3
 
 Question
-A robot moves in a plane starting from the original point (0,0). The robot can move toward UP, DOWN, LEFT and RIGHT with a given steps. The trace of robot movement is shown as the following:
+A robot moves in a plane starting from the original point (0,0). The robot can move toward UP, DOWN, LEFT and RIGHT with a given step. The trace of robot movement is shown as the following:
 UP 5
 DOWN 3
 LEFT 3
 RIGHT 2
 ¡­
-The numbers after the direction are steps. Please write a program to compute the distance from current position after a sequence of movement and original point. If the distance is a float, then just print the nearest integer.
+The numbers after the direction are steps. Please write a program to compute the distance from the current position after a sequence of movement and original point. If the distance is a float, then just print the nearest integer.
 Example:
-If the following tuples are given as input to the program:
+If the following lines are given as console input to the program:
 UP 5
 DOWN 3
 LEFT 3
@@ -595,7 +687,8 @@ Then, the output of the program should be:
 Hints:
 In case of input data being supplied to the question, it should be assumed to be a console input.
 
-Solution:
+<details>
+<summary><b>Solution - Click to expand</b></summary>
 
 ```python
 import math
@@ -621,6 +714,8 @@ while True:
 print(int(round(math.sqrt(pos[1]**2+pos[0]**2))))
 ```
 
+</details>
+
 ### Question 22
 Level 3
 
@@ -628,7 +723,7 @@ Question:
 Write a program to compute the frequency of the words from the input. The output should output after sorting the key alphanumerically. 
 Suppose the following input is supplied to the program:
 New to Python or choosing between Python 2 and Python 3? Read Python 2 or Python 3.
-Then, the output should be:
+Then the output should be:
 2:2
 3.:1
 3?:1
@@ -644,7 +739,8 @@ to:1
 Hints
 In case of input data being supplied to the question, it should be assumed to be a console input.
 
-Solution:
+<details>
+<summary><b>Solution - Click to expand</b></summary>
 
 ```python
 freq = {}   # frequency of words in text
@@ -659,6 +755,8 @@ for w in words:
     print("%s:%d" % (w,freq[w]))
 ```
 
+</details>
+
 ### Question 23
 level 1
 
@@ -668,7 +766,8 @@ Write a method which can calculate square value of number
 Hints:
 Using the ** operator
 
-Solution:
+<details>
+<summary><b>Solution - Click to expand</b></summary>
 
 ```python
 def square(num):
@@ -677,6 +776,8 @@ def square(num):
 print(square(2))
 print(square(3))
 ```
+
+</details>
 
 ### Question 24
 Level 1
@@ -691,7 +792,9 @@ And add document for your own function
 Hints:
 The built-in document method is __doc__
 
-Solution:
+<details>
+<summary><b>Solution - Click to expand</b></summary>
+
 ```python
 print(abs.__doc__)
 print(int.__doc__)
@@ -700,13 +803,16 @@ print(input.__doc__)
 def square(num):
     '''Return the square value of the input number.
     
-    The input number must be integer.
+    The input number must be an integer.
     '''
     return num ** 2
 
 print(square(2))
 print(square.__doc__)
 ```
+
+</details>
+
 ### Question 25
 Level 1
 
@@ -717,7 +823,9 @@ Hints:
 Define a instance parameter, need add it in __init__ method
 You can init a object with construct parameter or set the value later
 
-Solution:
+<details>
+<summary><b>Solution - Click to expand</b></summary>
+
 ```python
 class Person:
     # Define the class parameter "name"
@@ -735,13 +843,16 @@ nico.name = "Nico"
 print("%s name is %s" % (Person.name, nico.name))
 ```
 
+</details>
+
 ### Question 26:
-Define a function which can compute the sum of two numbers.
+Define a function that can compute the sum of two numbers.
 
 Hints:
 Define a function with two numbers as arguments. You can compute the sum in the function and return the value.
 
-Solution
+<details>
+<summary><b>Solution - Click to expand</b></summary>
 
 ```python
 def SumFunction(number1, number2):
@@ -750,35 +861,45 @@ def SumFunction(number1, number2):
 print(SumFunction(1,2))
 ```
 
+</details>
+
 ### Question 27
-Define a function that can convert a integer into a string and print it in console.
+Define a function that can convert an integer into a string and print it in console.
 
 Hints:
 
-Use str() to convert a number to string.
+Use str() to convert a number to a string.
 
-Solution
+<details>
+<summary><b>Solution - Click to expand</b></summary>
+
 ```python
 def printValue(n):
     print(str(n))
 
 printValue(3)
 ```
+
+</details>
 
 ### Question 28
-Define a function that can convert a integer into a string and print it in console.
+Define a function that can convert an integer into a string and print it in console.
 
 Hints:
 
-Use str() to convert a number to string.
+Use str() to convert a number to a string.
 
-Solution
+<details>
+<summary><b>Solution - Click to expand</b></summary>
+
 ```python
 def printValue(n):
     print(str(n))
 
 printValue(3)
 ```
+
+</details>
 
 ### Question 29
 Define a function that can receive two integral numbers in string form and compute their sum and then print it in console.
@@ -787,13 +908,17 @@ Hints:
 
 Use int() to convert a string to integer.
 
-Solution
+<details>
+<summary><b>Solution - Click to expand</b></summary>
+
 ```python
 def printValue(s1,s2):
     print(int(s1)+int(s2))
 
 printValue("3","4")
 ```
+
+</details>
 
 ### Question 30
 Define a function that can accept two strings as input and concatenate them and then print it in console.
@@ -802,7 +927,9 @@ Hints:
 
 Use + to concatenate the strings
 
-Solution
+<details>
+<summary><b>Solution - Click to expand</b></summary>
+
 ```python
 def printValue(s1,s2):
     print(s1+s2)
@@ -810,14 +937,18 @@ def printValue(s1,s2):
 printValue("3","4") #34
 ```
 
+</details>
+
 ### Question 31
-Define a function that can accept two strings as input and print the string with maximum length in console. If two strings have the same length, then the function should print al l strings line by line.
+Define a function that can accept two strings as input and print the string with maximum length in console. If two strings have the same length, then the function should print all strings line by line.
 
 Hints:
 
 Use len() function to get the length of a string
 
-Solution
+<details>
+<summary><b>Solution - Click to expand</b></summary>
+
 ```python
 def printValue(s1,s2):
     len1 = len(s1)
@@ -833,6 +964,9 @@ def printValue(s1,s2):
 printValue("one","three")
 
 ```
+
+</details>
+
 ### Question 32
 Define a function that can accept an integer number as input and print the "It is an even number" if the number is even, otherwise print "It is an odd number".
 
@@ -840,7 +974,9 @@ Hints:
 
 Use % operator to check if a number is even or odd.
 
-Solution
+<details>
+<summary><b>Solution - Click to expand</b></summary>
+
 ```python
 def checkValue(n):
     if n%2 == 0:
@@ -849,17 +985,22 @@ def checkValue(n):
         print("It is an odd number")
         
 checkValue(7)
+```
+
+</details>
 
 ### Question 33
-Define a function which can print a dictionary where the keys are numbers between 1 and 3 (both included) and the values are square of keys.
+Define a function that can print a dictionary where the keys are numbers between 1 and 3 (both included) and the values are squares of keys.
 
 Hints:
 
 Use dict[key]=value pattern to put entry into a dictionary.
-Use ** operator to get power of a number.
+Use ** operator to get the power of a number.
 
-Solution
-​```python
+<details>
+<summary><b>Solution - Click to expand</b></summary>
+
+```python
 def printDict():
     d=dict()
     d[1]=1
@@ -869,16 +1010,21 @@ def printDict():
         
 printDict()
 ```
+
+</details>
+
 ### Question 34
-Define a function which can print a dictionary where the keys are numbers between 1 and 20 (both included) and the values are square of keys.
+Define a function that can print a dictionary where the keys are numbers between 1 and 20 (both included) and the values are squares of keys.
 
 Hints:
 
 Use dict[key]=value pattern to put entry into a dictionary.
-Use ** operator to get power of a number.
+Use ** operator to get the power of a number.
 Use range() for loops.
 
-Solution
+<details>
+<summary><b>Solution - Click to expand</b></summary>
+
 ```python
 def printDict():
 	d=dict()
@@ -889,17 +1035,21 @@ def printDict():
 printDict()
 ```
 
+</details>
+
 ### Question 35
-Define a function which can generate a dictionary where the keys are numbers between 1 and 20 (both included) and the values are square of keys. The function should just print the values only.
+Define a function that can generate a dictionary where the keys are numbers between 1 and 20 (both included) and the values are squares of keys. The function should just print the values only.
 
 Hints:
 
 Use dict[key]=value pattern to put entry into a dictionary.
-Use ** operator to get power of a number.
+Use ** operator to get the power of a number.
 Use range() for loops.
-Use keys() to iterate keys in the dictionary. Also we can use item() to get key/value pairs.
+Use keys() to iterate keys in the dictionary. Also, we can use item() to get key/value pairs.
 
-Solution
+<details>
+<summary><b>Solution - Click to expand</b></summary>
+
 ```python
 def printDict():
 	d=dict()
@@ -911,17 +1061,21 @@ def printDict():
 printDict()
 ```
 
+</details>
+
 ### Question 36
-Define a function which can generate a dictionary where the keys are numbers between 1 and 20 (both included) and the values are square of keys. The function should just print the keys only.
+Define a function that can generate a dictionary where the keys are numbers between 1 and 20 (both included) and the values are squares of keys. The function should just print the keys only.
 
 Hints:
 
 Use dict[key]=value pattern to put entry into a dictionary.
-Use ** operator to get power of a number.
+Use ** operator to get the power of a number.
 Use range() for loops.
-Use keys() to iterate keys in the dictionary. Also we can use item() to get key/value pairs.
+Use keys() to iterate keys in the dictionary. Also, we can use item() to get key/value pairs.
 
-Solution
+<details>
+<summary><b>Solution - Click to expand</b></summary>
+
 ```python
 def printDict():
 	d=dict()
@@ -933,16 +1087,20 @@ def printDict():
 printDict()
 ```
 
+</details>
+
 ### Question 37
 Define a function which can generate and print a list where the values are square of numbers between 1 and 20 (both included).
 
 Hints:
 
-Use ** operator to get power of a number.
+Use ** operator to get the power of a number.
 Use range() for loops.
 Use list.append() to add values into a list.
 
-Solution
+<details>
+<summary><b>Solution - Click to expand</b></summary>
+
 ```python
 def printList():
 	li=list()
@@ -952,17 +1110,22 @@ def printList():
 
 printList()
 ```
+
+</details>
+
 ### Question 38
-Define a function which can generate a list where the values are square of numbers between 1 and 20 (both included). Then the function needs to print the first 5 elements in the list.
+Define a function that can generate a list where the values are square of numbers between 1 and 20 (both included). Then the function needs to print the first 5 elements in the list.
 
 Hints:
 
-Use ** operator to get power of a number.
+Use ** operator to get the power of a number.
 Use range() for loops.
 Use list.append() to add values into a list.
 Use [n1:n2] to slice a list
 
-Solution
+<details>
+<summary><b>Solution - Click to expand</b></summary>
+
 ```python
 def printList():
 	li=list()
@@ -973,17 +1136,21 @@ def printList():
 printList()
 ```
 
+</details>
+
 ### Question 39
-Define a function which can generate a list where the values are square of numbers between 1 and 20 (both included). Then the function needs to print the last 5 elements in the list.
+Define a function that can generate a list where the values are square of numbers between 1 and 20 (both included). Then the function needs to print the last 5 elements in the list.
 
 Hints:
 
-Use ** operator to get power of a number.
+Use ** operator to get the power of a number.
 Use range() for loops.
 Use list.append() to add values into a list.
 Use [n1:n2] to slice a list
 
-Solution
+<details>
+<summary><b>Solution - Click to expand</b></summary>
+
 ```python
 def printList():
 	li=list()
@@ -993,17 +1160,22 @@ def printList():
 
 printList()
 ```
+
+</details>
+
 ### Question 40
-Define a function which can generate a list where the values are square of numbers between 1 and 20 (both included). Then the function needs to print all values except the first 5 elements in the list.
+Define a function that can generate a list where the values are square of numbers between 1 and 20 (both included). Then the function needs to print all values except the first 5 elements in the list.
 
 Hints:
 
-Use ** operator to get power of a number.
+Use ** operator to get the power of a number.
 Use range() for loops.
 Use list.append() to add values into a list.
 Use [n1:n2] to slice a list
 
-Solution
+<details>
+<summary><b>Solution - Click to expand</b></summary>
+
 ```python
 def printList():
 	li=list()
@@ -1014,17 +1186,21 @@ def printList():
 printList()
 ```
 
+</details>
+
 ### Question 41
 Define a function which can generate and print a tuple where the value are square of numbers between 1 and 20 (both included). 
 
 Hints:
 
-Use ** operator to get power of a number.
+Use ** operator to get the power of a number.
 Use range() for loops.
 Use list.append() to add values into a list.
 Use tuple() to get a tuple from a list.
 
-Solution
+<details>
+<summary><b>Solution - Click to expand</b></summary>
+
 ```python
 def printTuple():
 	li=list()
@@ -1034,6 +1210,9 @@ def printTuple():
 		
 printTuple()
 ```
+
+</details>
+
 ### Question 42
 With a given tuple (1,2,3,4,5,6,7,8,9,10), write a program to print the first half values in one line and the last half values in one line. 
 
@@ -1041,7 +1220,9 @@ Hints:
 
 Use [n1:n2] notation to get a slice from a tuple.
 
-Solution
+<details>
+<summary><b>Solution - Click to expand</b></summary>
+
 ```python
 tp=(1,2,3,4,5,6,7,8,9,10)
 tp1=tp[:5]
@@ -1049,6 +1230,8 @@ tp2=tp[5:]
 print(tp1)
 print(tp2)
 ```
+
+</details>
 
 ### Question 43
 Write a program to generate and print another tuple whose values are even numbers in the given tuple (1,2,3,4,5,6,7,8,9,10). 
@@ -1058,7 +1241,9 @@ Hints:
 Use "for" to iterate the tuple
 Use tuple() to generate a tuple from a list.
 
-Solution
+<details>
+<summary><b>Solution - Click to expand</b></summary>
+
 ```python
 tp=(1,2,3,4,5,6,7,8,9,10)
 li=list()
@@ -1069,6 +1254,9 @@ for i in tp:
 tp2=tuple(li)
 print(tp2)
 ```
+
+</details>
+
 ### Question 44
 Write a program which accepts a string as input to print "Yes" if the string is "yes" or "YES" or "Yes", otherwise print "No". 
 
@@ -1076,7 +1264,9 @@ Hints:
 
 Use if statement to judge condition.
 
-Solution
+<details>
+<summary><b>Solution - Click to expand</b></summary>
+
 ```python
 s= raw_input()
 if s=="yes" or s=="YES" or s=="Yes":
@@ -1084,20 +1274,27 @@ if s=="yes" or s=="YES" or s=="Yes":
 else:
     print "No"
 ```
+
+</details>
+
 ### Question 45
-Write a program which can filter even numbers in a list by using filter function. The list is: [1,2,3,4,5,6,7,8,9,10].
+Write a program that can filter even numbers in a list by using the filter function. The list is: [1,2,3,4,5,6,7,8,9,10].
 
 Hints:
 
 Use filter() to filter some elements in a list.
 Use lambda to define anonymous functions.
 
-Solution
+<details>
+<summary><b>Solution - Click to expand</b></summary>
+
 ```python
 li = [1,2,3,4,5,6,7,8,9,10]
 evenNumbers = filter(lambda x: x%2==0, li)
 print(evenNumbers)
 ```
+
+</details>
 
 ### Question 46
 Write a program which can map() to make a list whose elements are square of elements in [1,2,3,4,5,6,7,8,9,10].
@@ -1106,53 +1303,70 @@ Hints
 Use map() to generate a list.
 Use lambda to define anonymous functions.
 
-Solution
+<details>
+<summary><b>Solution - Click to expand</b></summary>
+
 ```python
 li = [1,2,3,4,5,6,7,8,9,10]
 squaredNumbers = map(lambda x: x**2, li)
 print(squaredNumbers)
 ```
 
+</details>
+
 ### Question 47
-Write a program which can map() and filter() to make a list whose elements are square of even number in [1,2,3,4,5,6,7,8,9,10].
+Write a program which can map() and filter() to make a list whose elements are squares of even numbers in [1,2,3,4,5,6,7,8,9,10].
 
 Hints
 Use map() to generate a list.
 Use filter() to filter elements of a list.
 Use lambda to define anonymous functions.
 
-Solution
+<details>
+<summary><b>Solution - Click to expand</b></summary>
+
 ```python
 li = [1,2,3,4,5,6,7,8,9,10]
 evenNumbers = map(lambda x: x**2, filter(lambda x: x%2==0, li))
 print(evenNumbers)
 ```
+
+</details>
+
 ### Question 48
-Write a program which can filter() to make a list whose elements are even number between 1 and 20 (both included).
+Write a program that can filter() to make a list whose elements are even numbers between 1 and 20 (both included).
 
 Hints:
 
 Use filter() to filter elements of a list.
 Use lambda to define anonymous functions.
 
-Solution
+<details>
+<summary><b>Solution - Click to expand</b></summary>
+
 ```python
 evenNumbers = filter(lambda x: x%2==0, range(1,21))
 print(evenNumbers)
 ```
 
+</details>
+
 ### Question 49
-Write a program which can map() to make a list whose elements are square of numbers between 1 and 20 (both included).
+Write a program that can map() to make a list whose elements are square of numbers between 1 and 20 (both included).
 
 Hints
 Use map() to generate a list.
 Use lambda to define anonymous functions.
 
-Solution
+<details>
+<summary><b>Solution - Click to expand</b></summary>
+
 ```python
 squaredNumbers = map(lambda x: x**2, range(1,21))
 print(squaredNumbers)
 ```
+
+</details>
 
 ### Question 50
 Define a class named American which has a static method called printNationality.
@@ -1160,7 +1374,9 @@ Define a class named American which has a static method called printNationality.
 Hints:
 Use @staticmethod decorator to define class static method.
 
-Solution
+<details>
+<summary><b>Solution - Click to expand</b></summary>
+
 ```python
 class American(object):
     @staticmethod
@@ -1172,6 +1388,8 @@ anAmerican.printNationality()
 American.printNationality()
 ```
 
+</details>
+
 ### Question 51
 Define a class named American and its subclass NewYorker. 
 
@@ -1179,7 +1397,9 @@ Hints:
 
 Use class Subclass(ParentClass) to define a subclass.
 
-Solution:
+<details>
+<summary><b>Solution - Click to expand</b></summary>
+
 ```python
 class American(object):
     pass
@@ -1193,6 +1413,8 @@ print(anAmerican)
 print(aNewYorker)
 ```
 
+</details>
+
 ### Question 52
 Define a class named Circle which can be constructed by a radius. The Circle class has a method which can compute the area. 
 
@@ -1200,7 +1422,9 @@ Hints:
 
 Use def methodName(self) to define a method.
 
-Solution:
+<details>
+<summary><b>Solution - Click to expand</b></summary>
+
 ```python
 class Circle(object):
     def __init__(self, r):
@@ -1213,14 +1437,18 @@ aCircle = Circle(2)
 print aCircle.area()
 ```
 
+</details>
+
 ### Question 53
-Define a class named Rectangle which can be constructed by a length and width. The Rectangle class has a method which can compute the area. 
+Define a class named Rectangle which can be constructed by a length and width. The Rectangle class has a method that can compute the area. 
 
 Hints:
 
 Use def methodName(self) to define a method.
 
-Solution:
+<details>
+<summary><b>Solution - Click to expand</b></summary>
+
 ```python
 class Rectangle(object):
     def __init__(self, l, w):
@@ -1234,14 +1462,18 @@ aRectangle = Rectangle(2,10)
 print(aRectangle.area())
 ```
 
+</details>
+
 ### Question 54
-Define a class named Shape and its subclass Square. The Square class has an init function which takes a length as argument. Both classes have a area function which can print the area of the shape where Shape's area is 0 by default.
+Define a class named Shape and its subclass Square. The Square class has an init function which takes a length as an argument. Both classes have an area function that can print the area of the shape where Shape's area is 0 by default.
 
 Hints:
 
 To override a method in super class, we can define a method with the same name in the super class.
 
-Solution:
+<details>
+<summary><b>Solution - Click to expand</b></summary>
+
 ```python
 class Shape(object):
     def __init__(self):
@@ -1262,6 +1494,8 @@ aSquare= Square(3)
 print(aSquare.area())
 ```
 
+</details>
+
 ### Question 55
 Please raise a RuntimeError exception.
 
@@ -1269,11 +1503,14 @@ Hints:
 
 Use raise() to raise an exception.
 
-Solution:
+<details>
+<summary><b>Solution - Click to expand</b></summary>
 
 ```python
 raise RuntimeError('something wrong')
 ```
+
+</details>
 
 ### Question 56
 Write a function to compute 5/0 and use try/except to catch the exceptions.
@@ -1282,7 +1519,9 @@ Hints:
 
 Use try/except to catch exceptions.
 
-Solution:
+<details>
+<summary><b>Solution - Click to expand</b></summary>
+
 ```python
 def throws():
     return 5/0
@@ -1297,14 +1536,18 @@ finally:
     print('In finally block for cleanup')
 ```
 
+</details>
+
 ### Question 57
-Define a custom exception class which takes a string message as attribute.
+Define a custom exception class that takes a string message as an attribute.
 
 Hints:
 
 To define a custom exception, we need to define a class inherited from Exception.
 
-Solution:
+<details>
+<summary><b>Solution - Click to expand</b></summary>
+
 ```python
 class MyError(Exception):
     """My own exception class
@@ -1319,8 +1562,10 @@ class MyError(Exception):
 error = MyError("something wrong")
 ```
 
+</details>
+
 ### Question 58
-Assuming that we have some email addresses in the "username@companyname.com" format, please write program to print the user name of a given email address. Both user names and company names are composed of letters only.
+Assuming that we have some email addresses in the "username@companyname.com" format, please write a program to print the user name of a given email address. Both user names and company names are composed of letters only.
 
 Example:
 If the following email address is given as input to the program:
@@ -1337,7 +1582,9 @@ Hints:
 
 Use \w to match letters.
 
-Solution:
+<details>
+<summary><b>Solution - Click to expand</b></summary>
+
 ```python
 import re
 emailAddress = raw_input()
@@ -1346,8 +1593,10 @@ r2 = re.match(pat2,emailAddress)
 print(r2.group(1))
 ```
 
+</details>
+
 ### Question 59
-Assuming that we have some email addresses in the "username@companyname.com" format, please write program to print the company name of a given email address. Both user names and company names are composed of letters only.
+Assuming that we have some email addresses in the "username@companyname.com" format, please write a program to print the company name of a given email address. Both user names and company names are composed of letters only.
 
 Example:
 If the following email address is given as input to the program:
@@ -1364,7 +1613,9 @@ Hints:
 
 Use \w to match letters.
 
-Solution:
+<details>
+<summary><b>Solution - Click to expand</b></summary>
+
 ```python
 import re
 emailAddress = raw_input()
@@ -1373,11 +1624,13 @@ r2 = re.match(pat2,emailAddress)
 print(r2.group(2))
 ```
 
+</details>
+
 ### Question 60
-Write a program which accepts a sequence of words separated by whitespace as input to print the words composed of digits only.
+Write a program that accepts a sequence of words separated by whitespace as input to print the words composed of digits only.
 
 Example:
-If the following words is given as input to the program:
+If the following words are given as input to the program:
 
 2 cats and 3 dogs.
 
@@ -1389,14 +1642,18 @@ In case of input data being supplied to the question, it should be assumed to be
 
 Hints:
 
-Use re.findall() to find all substring using regex.
+Use re.findall() to find all substrings using regex.
 
-Solution:
+<details>
+<summary><b>Solution - Click to expand</b></summary>
+
 ```python
 import re
 s = raw_input()
 print(re.findall("\d+",s))
 ```
+
+</details>
 
 ### Question 61
 Print a unicode string "hello world".
@@ -1405,11 +1662,15 @@ Hints:
 
 Use u'strings' format to define unicode string.
 
-Solution:
+<details>
+<summary><b>Solution - Click to expand</b></summary>
+
 ```python
 unicodeString = u"hello world!"
 print(unicodeString)
 ```
+
+</details>
 
 ### Question 62
 Write a program to read an ASCII string and to convert it to a unicode string encoded by utf-8.
@@ -1418,12 +1679,16 @@ Hints:
 
 Use unicode() function to convert.
 
-Solution:
+<details>
+<summary><b>Solution - Click to expand</b></summary>
+
 ```python
 s = input()
 u = unicode( s ,"utf-8")
 print(u)
 ```
+
+</details>
 
 ### Question 63
 
@@ -1431,13 +1696,17 @@ Write a special comment to indicate a Python source code file is in unicode.
 
 Hints:
 
-Solution:
+<details>
+<summary><b>Solution - Click to expand</b></summary>
+
 ```python
 
 # -*- coding: utf-8 -*-
 
 #----------------------------------------#
 ```
+
+</details>
 
 ### Question 64
 
@@ -1457,7 +1726,9 @@ In case of input data being supplied to the question, it should be assumed to be
 Hints:
 Use float() to convert an integer to a float
 
-Solution:
+<details>
+<summary><b>Solution - Click to expand</b></summary>
+
 ```python
 n=int(input())
 sum=0.0
@@ -1465,6 +1736,8 @@ for i in range(1,n+1):
     sum += float(float(i)/(i+1))
 print(sum)
 ```
+
+</details>
 
 ### Question 65
 
@@ -1489,7 +1762,9 @@ In case of input data being supplied to the question, it should be assumed to be
 Hints:
 We can define recursive function in Python.
 
-Solution:
+<details>
+<summary><b>Solution - Click to expand</b></summary>
+
 ```python
 def f(n):
     if n==0:
@@ -1500,6 +1775,8 @@ def f(n):
 n=int(input())
 print(f(n))
 ```
+
+</details>
 
 ### Question 66
 The Fibonacci Sequence is computed based on the following formula:
@@ -1525,7 +1802,9 @@ Hints:
 We can define recursive function in Python.
 
 
-Solution:
+<details>
+<summary><b>Solution - Click to expand</b></summary>
+
 ```python
 def f(n):
     if n == 0: return 0
@@ -1536,6 +1815,8 @@ n=int(input())
 print(f(n))
 ```
 
+</details>
+
 ### Question 67
 The Fibonacci Sequence is computed based on the following formula:
 
@@ -1543,7 +1824,7 @@ f(n)=0 if n=0
 f(n)=1 if n=1
 f(n)=f(n-1)+f(n-2) if n>1
 
-Please write a program using list comprehension to print the Fibonacci Sequence in comma separated form with a given n input by console.
+Please write a program using list comprehension to print the Fibonacci Sequence in comma-separated form with a given n input by console.
 
 Example:
 If the following n is given as input to the program:
@@ -1562,7 +1843,9 @@ Use string.join() to join a list of strings.
 
 In case of input data being supplied to the question, it should be assumed to be a console input.
 
-Solution:
+<details>
+<summary><b>Solution - Click to expand</b></summary>
+
 ```python
 def f(n):
     if n == 0: return 0
@@ -1574,9 +1857,11 @@ values = [str(f(x)) for x in range(0, n+1)]
 print(",".join(values))
 ```
 
+</details>
+
 ### Question 68
 
-Please write a program using generator to print the even numbers between 0 and n in comma separated form while n is input by console.
+Please write a program using generator to print the even numbers between 0 and n in comma-separated form while n is input by console.
 
 Example:
 If the following n is given as input to the program:
@@ -1592,7 +1877,9 @@ Use yield to produce the next value in generator.
 
 In case of input data being supplied to the question, it should be assumed to be a console input.
 
-Solution:
+<details>
+<summary><b>Solution - Click to expand</b></summary>
+
 ```python
 def EvenGenerator(n):
     i=0
@@ -1610,8 +1897,10 @@ for i in EvenGenerator(n):
 print(",".join(values))
 ```
 
+</details>
+
 ### Question 69
-Please write a program using generator to print the numbers which can be divisible by 5 and 7 between 0 and n in comma separated form while n is input by console.
+Please write a program using generator to print the numbers which can be divisible by 5 and 7 between 0 and n in comma-separated form while n is input by console.
 
 Example:
 If the following n is given as input to the program:
@@ -1627,7 +1916,9 @@ Use yield to produce the next value in generator.
 
 In case of input data being supplied to the question, it should be assumed to be a console input.
 
-Solution:
+<details>
+<summary><b>Solution - Click to expand</b></summary>
+
 ```python
 def NumGenerator(n):
     for i in range(n+1):
@@ -1642,21 +1933,27 @@ for i in NumGenerator(n):
 print(",".join(values))
 ```
 
+</details>
+
 ### Question 70
 Please write assert statements to verify that every number in the list [2,4,6,8] is even.
 
 Hints:
-Use "assert expression" to make assertion.
+Use "assert expression" to make an assertion.
 
-Solution:
+<details>
+<summary><b>Solution - Click to expand</b></summary>
+
 ```python
 li = [2,4,6,8]
 for i in li:
     assert i%2==0
 ```
 
+</details>
+
 ### Question 71
-Please write a program which accepts basic mathematic expression from console and print the evaluation result.
+Please write a program that accepts a basic mathematical expression from console and print the evaluation result.
 
 Example:
 If the following string is given as input to the program:
@@ -1671,11 +1968,15 @@ Hints:
 Use eval() to evaluate an expression.
 
 
-Solution:
+<details>
+<summary><b>Solution - Click to expand</b></summary>
+
 ```python
 expression = raw_input()
 print(eval(expression))
 ```
+
+</details>
 
 ### Question 72
 Please write a binary search function which searches an item in a sorted list. The function should return the index of element to be searched in the list.
@@ -1683,7 +1984,9 @@ Please write a binary search function which searches an item in a sorted list. T
 Hints:
 Use if/elif to deal with conditions.
 
-Solution:
+<details>
+<summary><b>Solution - Click to expand</b></summary>
+
 ```python
 import math
 def bin_search(li, element):
@@ -1705,6 +2008,8 @@ li=[2,5,7,9,11,17,222]
 print(bin_search(li,11))
 print(bin_search(li,12))
 ```
+
+</details>
 
 ### Question 73
 Please write a binary search function which searches an item in a sorted list. The function should return the index of element to be searched in the list.
@@ -1712,7 +2017,9 @@ Please write a binary search function which searches an item in a sorted list. T
 Hints:
 Use if/elif to deal with conditions.
 
-Solution:
+<details>
+<summary><b>Solution - Click to expand</b></summary>
+
 ```python
 import math
 def bin_search(li, element):
@@ -1735,17 +2042,23 @@ print(bin_search(li,11))
 print(bin_search(li,12))
 ```
 
+</details>
+
 ### Question 74
 Please generate a random float where the value is between 10 and 100 using Python math module.
 
 Hints:
 Use random.random() to generate a random float in [0,1].
 
-Solution:
+<details>
+<summary><b>Solution - Click to expand</b></summary>
+
 ```python
 import random
 print(random.random()*100)
 ```
+
+</details>
 
 ### Question 75
 Please generate a random float where the value is between 5 and 95 using Python math module.
@@ -1753,11 +2066,15 @@ Please generate a random float where the value is between 5 and 95 using Python 
 Hints:
 Use random.random() to generate a random float in [0,1].
 
-Solution:
+<details>
+<summary><b>Solution - Click to expand</b></summary>
+
 ```python
 import random
 print(random.random()*100-5)
 ```
+
+</details>
 
 ### Question 76
 Please write a program to output a random even number between 0 and 10 inclusive using random module and list comprehension.
@@ -1765,11 +2082,15 @@ Please write a program to output a random even number between 0 and 10 inclusive
 Hints:
 Use random.choice() to a random element from a list.
 
-Solution:
+<details>
+<summary><b>Solution - Click to expand</b></summary>
+
 ```python
 import random
 print(random.choice([i for i in range(11) if i%2==0]))
 ```
+
+</details>
 
 ### Question 77
 Please write a program to output a random number, which is divisible by 5 and 7, between 0 and 10 inclusive using random module and list comprehension.
@@ -1777,11 +2098,15 @@ Please write a program to output a random number, which is divisible by 5 and 7,
 Hints:
 Use random.choice() to a random element from a list.
 
-Solution:
+<details>
+<summary><b>Solution - Click to expand</b></summary>
+
 ```python
 import random
 print(random.choice([i for i in range(201) if i%5==0 and i%7==0]))
 ```
+
+</details>
 
 ### Question 78
 Please write a program to generate a list with 5 random numbers between 100 and 200 inclusive.
@@ -1789,11 +2114,15 @@ Please write a program to generate a list with 5 random numbers between 100 and 
 Hints:
 Use random.sample() to generate a list of random values.
 
-Solution:
+<details>
+<summary><b>Solution - Click to expand</b></summary>
+
 ```python
 import random
-print(random.sample(range(100), 5))
+print(random.sample(range(100, 201), 5))
 ```
+
+</details>
 
 ### Question 79
 Please write a program to randomly generate a list with 5 even numbers between 100 and 200 inclusive.
@@ -1801,35 +2130,47 @@ Please write a program to randomly generate a list with 5 even numbers between 1
 Hints:
 Use random.sample() to generate a list of random values.
 
-Solution:
+<details>
+<summary><b>Solution - Click to expand</b></summary>
+
 ```python
 import random
 print(random.sample([i for i in range(100,201) if i%2==0], 5))
 ```
 
+</details>
+
 ### Question 80
-Please write a program to randomly generate a list with 5 numbers, which are divisible by 5 and 7 , between 1 and 1000 inclusive.
+Please write a program to randomly generate a list with 5 numbers, which are divisible by 5 and 7, between 1 and 1000 inclusive.
 
 Hints:
 Use random.sample() to generate a list of random values.
 
-Solution:
+<details>
+<summary><b>Solution - Click to expand</b></summary>
+
 ```python
 import random
 print(random.sample([i for i in range(1,1001) if i%5==0 and i%7==0], 5))
 ```
 
+</details>
+
 ### Question 81
-Please write a program to randomly print a integer number between 7 and 15 inclusive.
+Please write a program to randomly print an integer number between 7 and 15 inclusive.
 
 Hints:
 Use random.randrange() to a random integer in a given range.
 
-Solution:
+<details>
+<summary><b>Solution - Click to expand</b></summary>
+
 ```python
 import random
 print(random.randrange(7,16))
 ```
+
+</details>
 
 ### Question 82
 Please write a program to compress and decompress the string "hello world!hello world!hello world!hello world!".
@@ -1837,7 +2178,9 @@ Please write a program to compress and decompress the string "hello world!hello 
 Hints:
 Use zlib.compress() and zlib.decompress() to compress and decompress a string.
 
-Solution:
+<details>
+<summary><b>Solution - Click to expand</b></summary>
+
 ```python
 import zlib
 s = b'hello world!hello world!hello world!hello world!'
@@ -1846,18 +2189,24 @@ print(t)
 print(zlib.decompress(t))
 ```
 
+</details>
+
 ### Question 83
-Please write a program to print the running time of execution of "1+1" for 100 times.
+Please write a program to print the running time of execution of "1+1" 100 times.
 
 Hints:
 Use timeit() function to measure the running time.
 
-Solution:
+<details>
+<summary><b>Solution - Click to expand</b></summary>
+
 ```python
 from timeit import Timer
 t = Timer("for i in range(100):1+1")
 print(t.timeit())
 ```
+
+</details>
 
 ### Question 84
 Please write a program to shuffle and print the list [3,6,7,8].
@@ -1865,13 +2214,17 @@ Please write a program to shuffle and print the list [3,6,7,8].
 Hints:
 Use shuffle() function to shuffle a list.
 
-Solution:
+<details>
+<summary><b>Solution - Click to expand</b></summary>
+
 ```python
 from random import shuffle
 li = [3,6,7,8]
 shuffle(li)
 print(li)
 ```
+
+</details>
 
 ### Question 85
 Please write a program to shuffle and print the list [3,6,7,8].
@@ -1879,7 +2232,9 @@ Please write a program to shuffle and print the list [3,6,7,8].
 Hints:
 Use shuffle() function to shuffle a list.
 
-Solution:
+<details>
+<summary><b>Solution - Click to expand</b></summary>
+
 ```python
 from random import shuffle
 li = [3,6,7,8]
@@ -1887,13 +2242,17 @@ shuffle(li)
 print(li)
 ```
 
+</details>
+
 ### Question 86
-Please write a program to generate all sentences where subject is in ["I", "You"] and verb is in ["Play", "Love"] and the object is in ["Hockey","Football"].
+Please write a program to generate all sentences where the subject is in ["I", "You"] and the verb is in ["Play", "Love"] and the object is in ["Hockey","Football"].
 
 Hints:
-Use list[index] notation to get a element from a list.
+Use list[index] notation to get an element from a list.
 
-Solution:
+<details>
+<summary><b>Solution - Click to expand</b></summary>
+
 ```python
 subjects=["I", "You"]
 verbs=["Play", "Love"]
@@ -1905,71 +2264,93 @@ for i in range(len(subjects)):
             print(sentence)
 ```
 
+</details>
+
 ### Question 87
 Please write a program to print the list after removing delete even numbers in [5,6,77,45,22,12,24].
 
 Hints:
-Use list comprehension to delete a bunch of element from a list.
+Use list comprehension to delete a bunch of elements from a list.
 
-Solution:
-```
+<details>
+<summary><b>Solution - Click to expand</b></summary>
+
+```python
 li = [5,6,77,45,22,12,24]
 li = [x for x in li if x%2!=0]
 print(li)
 ```
 
+</details>
+
 ### Question 88
 By using list comprehension, please write a program to print the list after removing delete numbers which are divisible by 5 and 7 in [12,24,35,70,88,120,155].
 
 Hints:
-Use list comprehension to delete a bunch of element from a list.
+Use list comprehension to delete a bunch of elements from a list.
 
-Solution:
-```
+<details>
+<summary><b>Solution - Click to expand</b></summary>
+
+```python
 li = [12,24,35,70,88,120,155]
 li = [x for x in li if x%5!=0 and x%7!=0]
 print(li)
 ```
 
+</details>
+
 ### Question 89
 By using list comprehension, please write a program to print the list after removing the 0th, 2nd, 4th,6th numbers in [12,24,35,70,88,120,155].
 
 Hints:
-Use list comprehension to delete a bunch of element from a list.
+Use list comprehension to delete a bunch of elements from a list.
 Use enumerate() to get (index, value) tuple.
 
-Solution:
+<details>
+<summary><b>Solution - Click to expand</b></summary>
+
 ```python
 li = [12,24,35,70,88,120,155]
 li = [x for (i,x) in enumerate(li) if i%2!=0]
 print(li)
 ```
 
+</details>
+
 ### Question 90
-By using list comprehension, please write a program generate a 3*5*8 3D array whose each element is 0.
+By using list comprehension, please write a program to generate a 3*5*8 3D array whose each element is 0.
 
 Hints:
 Use list comprehension to make an array.
 
-Solution:
-```
+<details>
+<summary><b>Solution - Click to expand</b></summary>
+
+```python
 array = [[ [0 for col in range(8)] for col in range(5)] for row in range(3)]
 print(array)
 ```
+
+</details>
 
 ### Question 91
 By using list comprehension, please write a program to print the list after removing the 0th,4th,5th numbers in [12,24,35,70,88,120,155].
 
 Hints:
-Use list comprehension to delete a bunch of element from a list.
+Use list comprehension to delete a bunch of elements from a list.
 Use enumerate() to get (index, value) tuple.
 
-Solution:
+<details>
+<summary><b>Solution - Click to expand</b></summary>
+
 ```python
 li = [12,24,35,70,88,120,155]
 li = [x for (i,x) in enumerate(li) if i not in (0,4,5)]
 print(li)
 ```
+
+</details>
 
 ### Question 92
 By using list comprehension, please write a program to print the list after removing the value 24 in [12,24,35,24,88,120,155].
@@ -1977,20 +2358,26 @@ By using list comprehension, please write a program to print the list after remo
 Hints:
 Use list's remove method to delete a value.
 
-Solution:
+<details>
+<summary><b>Solution - Click to expand</b></summary>
+
 ```python
 li = [12,24,35,24,88,120,155]
 li = [x for x in li if x!=24]
 print(li)
 ```
 
+</details>
+
 ### Question 93
-With two given lists [1,3,6,78,35,55] and [12,24,35,24,88,120,155], write a program to make a list whose elements are intersection of the above given lists.
+With two given lists [1,3,6,78,35,55] and [12,24,35,24,88,120,155], write a program to make a list whose elements are the intersection of the above given lists.
 
 Hints:
 Use set() and "&=" to do set intersection operation.
 
-Solution:
+<details>
+<summary><b>Solution - Click to expand</b></summary>
+
 ```python
 set1=set([1,3,6,78,35,55])
 set2=set([12,24,35,24,88,120,155])
@@ -1999,13 +2386,17 @@ li=list(set1)
 print(li)
 ```
 
+</details>
+
 ### Question 94
 With a given list [12,24,35,24,88,120,155,88,120,155], write a program to print this list after removing all duplicate values with original order reserved.
 
 Hints:
 Use set() to store a number of values without duplicate.
 
-Solution:
+<details>
+<summary><b>Solution - Click to expand</b></summary>
+
 ```python
 def removeDuplicate( li ):
     newli=[]
@@ -2021,13 +2412,17 @@ li=[12,24,35,24,88,120,155,88,120,155]
 print(removeDuplicate(li))
 ```
 
+</details>
+
 ### Question 95
 Define a class Person and its two child classes: Male and Female. All classes have a method "getGender" which can print "Male" for Male class and "Female" for Female class.
 
 Hints:
 Use Subclass(Parentclass) to define a child class.
 
-Solution:
+<details>
+<summary><b>Solution - Click to expand</b></summary>
+
 ```python
 class Person(object):
     def getGender( self ):
@@ -2047,8 +2442,10 @@ print(aMale.getGender())
 print(aFemale.getGender())
 ```
 
+</details>
+
 ### Question 96
-Please write a program which count and print the numbers of each character in a string input by console.
+Please write a program that counts and prints the numbers of each character in a string input by console.
 
 Example:
 If the following string is given as input to the program:
@@ -2069,7 +2466,9 @@ Hints:
 Use dict to store key/value pairs.
 Use dict.get() method to lookup a key with default value.
 
-Solution:
+<details>
+<summary><b>Solution - Click to expand</b></summary>
+
 ```python
 dic = {}
 s=raw_input()
@@ -2078,8 +2477,10 @@ for s in s:
 print('\n'.join(['%s,%s' % (k, v) for k, v in dic.items()]))
 ```
 
+</details>
+
 ### Question 97
-Please write a program which accepts a string from console and print it in reverse order.
+Please write a program which accepts a string from console and prints it in reverse order.
 
 Example:
 If the following string is given as input to the program:
@@ -2091,17 +2492,21 @@ Then, the output of the program should be:
 ris etov ot esir
 
 Hints:
-Use list[::-1] to iterate a list in a reverse order.
+Use list[::-1] to iterate a list in reverse order.
 
-Solution:
+<details>
+<summary><b>Solution - Click to expand</b></summary>
+
 ```python
 s=raw_input()
 s = s[::-1]
 print(s)
 ```
 
+</details>
+
 ### Question 98
-Please write a program which accepts a string from console and print the characters that have even indexes.
+Please write a program which accepts a string from console and prints the characters that have even indexes.
 
 Example:
 If the following string is given as input to the program:
@@ -2115,33 +2520,43 @@ Helloworld
 Hints:
 Use list[::2] to iterate a list by step 2.
 
-Solution:
+<details>
+<summary><b>Solution - Click to expand</b></summary>
+
 ```python
 s=raw_input()
 s = s[::2]
 print(s)
 ```
 
+</details>
+
 ### Question 99
 Please write a program which prints all permutations of [1,2,3]
 
 Hints:
-Use itertools.permutations() to get permutations of list.
+Use itertools.permutations() to get permutations of the list.
 
-Solution:
+<details>
+<summary><b>Solution - Click to expand</b></summary>
+
 ```python
 import itertools
 print(list(itertools.permutations([1,2,3])))
 ```
 
+</details>
+
 ### Question 100
 Write a program to solve a classic ancient Chinese puzzle: 
-We count 35 heads and 94 legs among the chickens and rabbits in a farm. How many rabbits and how many chickens do we have?
+We count 35 heads and 94 legs among the chickens and rabbits on a farm. How many rabbits and how many chickens do we have?
 
 Hint:
-Use for loop to iterate all possible solutions.
+Use a for loop to iterate all possible solutions.
 
-Solution:
+<details>
+<summary><b>Solution - Click to expand</b></summary>
+
 ```python
 def solve(numheads,numlegs):
     ns='No solutions!'
@@ -2156,4 +2571,6 @@ numlegs=94
 solutions=solve(numheads,numlegs)
 print(solutions)
 ```
+
+</details>
 
