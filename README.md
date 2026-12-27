@@ -25,7 +25,15 @@ A collection of Python programming exercises, with hints and example solutions. 
 
 Try solving each exercise before reading the hints or examples. If you use an AI assistant, ask it for a hint first, then write and test your own solution.
 
-Some exercises come from older Python versions. If you find an outdated example or an error, an issue or correction is welcome.
+### Run an exercise
+
+1. Install Python 3 and verify it with `python3 --version` (or `py -3 --version` on Windows).
+2. Open the [Python 3 exercise collection](100%2B%20Python%20challenging%20programming%20exercises%20for%20Python%203.md), choose a question by level, and expand its solution only when needed.
+3. Copy the example into a new file, such as `exercise.py`, then run `python3 exercise.py` (or `py -3 exercise.py` on Windows). Enter the example input when requested; for exercises reading multiple lines, submit a blank line to finish when specified.
+
+The original TXT is retained as a historical Python 2 version: `raw_input()` and the old `print` syntax are not valid in Python 3. The Markdown collection is the recommended version and uses continuous question numbering from 1 to 100.
+
+If you find an error, include the question number, Python version, input, expected output and actual output when opening an issue.
 
 ## Beyond Python: what I'm building and learning today
 
